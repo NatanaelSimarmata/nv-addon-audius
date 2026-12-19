@@ -1,52 +1,34 @@
 {
   "id": "nv.novarion.addon.audius",
   "name": "Audius",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NovarioN",
-  "description": "Katalog gratis tanpa akun. Audius mentranskode ke MP3: plafon kelas = high, bukan lossless.",
+  "description": "Katalog gratis tanpa akun. Audius selalu mentranskode ke MP3 (plafon 320 kbps): kelas tertinggi yang jujur adalah high, bukan lossless.",
   "resources": [
     "search",
     "stream"
   ],
   "allowDownloads": 1,
   "qualityValues": [
-    "master",
-    "hires",
-    "lossless",
     "high",
     "low"
   ],
   "qualityLabels": [
-    "Master (DSD / 32-bit / >=352 kHz)",
-    "Hi-Res (24-bit)",
-    "Lossless CD (16-bit/44.1 kHz)",
-    "Lossy tinggi (192-320 kbps)",
-    "Lossy rendah (96-128 kbps)"
+    "Lossy tinggi (MP3 320 kbps)",
+    "Lossy rendah (MP3 96-128 kbps)"
   ],
   "settings": [
     {
       "key": "quality",
-      "default": "master",
+      "default": "high",
       "options": [
         {
-          "value": "master",
-          "label": "Master (DSD / 32-bit / >=352 kHz)"
-        },
-        {
-          "value": "hires",
-          "label": "Hi-Res (24-bit)"
-        },
-        {
-          "value": "lossless",
-          "label": "Lossless CD (16-bit/44.1 kHz)"
-        },
-        {
           "value": "high",
-          "label": "Lossy tinggi (192-320 kbps)"
+          "label": "Lossy tinggi (MP3 320 kbps)"
         },
         {
           "value": "low",
-          "label": "Lossy rendah (96-128 kbps)"
+          "label": "Lossy rendah (MP3 96-128 kbps)"
         }
       ]
     }
